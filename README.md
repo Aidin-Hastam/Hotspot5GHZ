@@ -15,8 +15,7 @@ tethering, keeping your hotspot name and password unchanged.
 
 ## Features
 
-- **Three-state switch** — Off / 2.4 GHz / 5 GHz in one liquid-glass
-  segmented control; flip to Off to turn the hotspot fully off, and back
+- **Three-state switch** — Off / 2.4 GHz / 5 GHz in one segmented control; flip to Off to turn the hotspot fully off, and back
   to 2.4 or 5 GHz to turn it on again.
 - **Live status & monitor** — current band, channel, connected-device
   count, and a Shizuku status indicator (red / amber / green), refreshed
@@ -32,10 +31,6 @@ tethering, keeping your hotspot name and password unchanged.
   is not granted, a step-by-step guide card appears with tappable actions
   (install Shizuku-Next, open Wireless debugging settings, open Shizuku,
   grant permission) and smoothly disappears once everything is ready.
-- **Liquid glass UI** — blue-and-black fullscreen liquid-glass design with
-  smooth animations throughout, an animated band switch, and an opening
-  animation.
-- **About section** — source link and credits in the app.
 
 ## How to use
 
