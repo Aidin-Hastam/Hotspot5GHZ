@@ -1,5 +1,7 @@
 # Hotspot5GHZ
 
+[آموزش فارسی](README-fa.md) | English
+
 Force the 5 GHz band on your Samsung mobile hotspot — no root required.
 
 On some Samsung phones (tested on a Galaxy A56, SM-A566B, One UI 9), the
