@@ -13,34 +13,14 @@ tethering, keeping your hotspot name and password unchanged.
 
 **Current version: v1.1**
 
-## What's new in v1.1
-
-Compared to v1.0:
-
-- **Three-state switch** — Off / 2.4 GHz / 5 GHz: turn the hotspot fully
-  off and back on from the app, not just switch bands.
-- **Live band status** — see the real active band and channel, plus a
-  connection/Shizuku monitor (connected clients, Shizuku status, alert
-  if Shizuku drops).
-- **Manual channel selection** — Auto or fixed 36 / 40 / 44 / 48.
-- **Connected devices** — list of clients connected to your hotspot.
-- **Home-screen widget** and **Quick Settings tile** — control the
-  hotspot without opening the app.
-- **Status notification** with quick actions while on 5 GHz.
-- **In-app Shizuku setup guide** — step-by-step card with tappable
-  actions when Shizuku is not running or not granted.
-- **Blue-and-black liquid glass UI** — fullscreen glass design, smooth
-  animations on every button, animated band switch, and an opening
-  animation.
-- **About section** with source link and credits.
-
 ## Features
 
 - **Three-state switch** — Off / 2.4 GHz / 5 GHz in one liquid-glass
   segmented control; flip to Off to turn the hotspot fully off, and back
   to 2.4 or 5 GHz to turn it on again.
-- **Live status** — current band, channel, connected-device count, and a
-  Shizuku status indicator (red / amber / green), refreshed automatically.
+- **Live status & monitor** — current band, channel, connected-device
+  count, and a Shizuku status indicator (red / amber / green), refreshed
+  automatically, with an alert if Shizuku drops.
 - **Channel select** — prefer Auto or a fixed channel
   (36 / 40 / 44 / 48).
 - **Connected devices** — see who is connected to your hotspot.
@@ -53,7 +33,9 @@ Compared to v1.0:
   (install Shizuku-Next, open Wireless debugging settings, open Shizuku,
   grant permission) and smoothly disappears once everything is ready.
 - **Liquid glass UI** — blue-and-black fullscreen liquid-glass design with
-  smooth animations throughout.
+  smooth animations throughout, an animated band switch, and an opening
+  animation.
+- **About section** — source link and credits in the app.
 
 ## How to use
 
