@@ -27,7 +27,7 @@ DEPS=$(ls "$OUT"/deps/*/classes.jar | paste -sd:)
 
 "$BT/aapt2" compile --dir app/src/main/res -o "$OUT/res.zip"
 "$BT/aapt2" link -I "$AJAR" --manifest app/src/main/AndroidManifest.xml -R "$OUT/res.zip" \
-  --min-sdk-version 30 --target-sdk-version 34 --version-code 13 --version-name 2.2 \
+  --min-sdk-version 30 --target-sdk-version 34 --version-code 14 --version-name 1.0 \
   -o "$OUT/unsigned.apk"
 (cd "$OUT/dex" && zip -q ../unsigned.apk classes.dex)
 

@@ -29,7 +29,7 @@ import java.util.Locale;
 
 
 /**
- * Hotspot5G Fix v2.2. MainActivity references only framework-public types
+ * Hotspot5G Fix v1.0. MainActivity references only framework-public types
  * and zero Shizuku types;
  * all stub-typed hidden-API code lives in Engine, loaded reflectively
  * after the UI is up so it can never block startup.
@@ -57,7 +57,7 @@ public class MainActivity extends Activity implements Work.Host {
             // Last-resort static UI so the user always sees something.
             try {
                 TextView tv = new TextView(this);
-                tv.setText("Hotspot5G Fix v2.2\nUI build failed: " + t);
+                tv.setText("Hotspot5G Fix v1.0\nUI build failed: " + t);
                 setContentView(tv);
             } catch (Throwable ignored) { }
             return;
@@ -84,7 +84,7 @@ public class MainActivity extends Activity implements Work.Host {
         step("requestRuntimePerms", this::requestRuntimePerms);
         step("refreshStatus", this::refreshStatus);
         App.breadcrumb(this, "init_done");
-        log("Hotspot5GHZ v2.2 ready. Start Shizuku, grant permission, then tap Force 5 GHz.");
+        log("Hotspot5GHZ v1.0 ready. Start Shizuku, grant permission, then tap Force 5 GHz.");
     }
 
     private interface Step { void run() throws Exception; }
@@ -128,7 +128,7 @@ public class MainActivity extends Activity implements Work.Host {
 
     // ---------- UI ----------
 
-    // ---------- UI (v2.2 redesign: dark, cards, no external resources) ----------
+    // ---------- UI (v1.0 redesign: dark, cards, no external resources) ----------
 
     private static final int C_BG = 0xFF0F1115;
     private static final int C_CARD = 0xFF1A1E26;
@@ -227,7 +227,7 @@ public class MainActivity extends Activity implements Work.Host {
 
         // Header
         root.addView(text("Hotspot5GHZ", 28, C_TEXT, true));
-        TextView sub = text("v2.2  •  5 GHz mobile hotspot for One UI 9", 13, C_MUTED, false);
+        TextView sub = text("v1.0  •  5 GHz mobile hotspot for One UI 9", 13, C_MUTED, false);
         LinearLayout.LayoutParams subLp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         subLp.bottomMargin = dp(16);
