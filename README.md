@@ -1,1 +1,53 @@
-IyBIb3RzcG90NUdIWgoKW9ii2YXZiNiy2LQg2YHYp9ix2LPbjF0oUkVBRE1FLWZhLm1kKSB8IEVuZ2xpc2gKCkZvcmNlIHRoZSA1IEdIeiBiYW5kIG9uIHlvdXIgU2Ftc3VuZyBtb2JpbGUgaG90c3BvdCDigJQgbm8gcm9vdCByZXF1aXJlZC4KCk9uIHNvbWUgU2Ftc3VuZyBwaG9uZXMgKHRlc3RlZCBvbiBhIEdhbGF4eSBBNTYsIFNNLUE1NjZCLCBPbmUgVUkgOSksIHRoZQo1IEdIeiBob3RzcG90IG9wdGlvbiBpcyBncmV5ZWQgb3V0IG9yIHRoZSBob3RzcG90IHNpbGVudGx5IGZhbGxzIGJhY2sgdG8KMi40IEdIeiwgZXZlbiB0aG91Z2ggdGhlIGhhcmR3YXJlIGZ1bGx5IHN1cHBvcnRzIDUgR0h6LiBIb3RzcG90NUdIWiB1c2VzCltTaGl6dWt1XShodHRwczovL3NoaXp1a3Uucmlra2EuYXBwLykgdG8gYXBwbHkgYSBwdXJlIDUgR0h6IFNvZnRBUApjb25maWd1cmF0aW9uIChub24tREZTIGNoYW5uZWxzIDM24oCTNDggYXJlIHRyaWVkIGF1dG9tYXRpY2FsbHkpIGFuZCByZXN0YXJ0CnRldGhlcmluZywga2VlcGluZyB5b3VyIGhvdHNwb3QgbmFtZSBhbmQgcGFzc3dvcmQgdW5jaGFuZ2VkLgoKIyMgSG93IHRvIHVzZQoKMS4gSW5zdGFsbCBhbmQgc3RhcnQgW1NoaXp1a3UtTmV4dF0oaHR0cHM6Ly9naXRodWIuY29tL3J1c2hpcmFucGlzZS9TaGl6dWt1LU5leHQpCiAgIChyZWNvbW1lbmRlZCDigJQgaXQgY2FuIHN0YXJ0IG9uIGJvb3QgYW5kIGV2ZW4gd2l0aG91dCBXaS1GaTsgdW5pbnN0YWxsIHRoZQogICBvZmZpY2lhbCBTaGl6dWt1IGZpcnN0LCBhcyB0aGUgc2lnbmluZyBrZXkgZGlmZmVycykuIFRoZSBvZmZpY2lhbAogICBbU2hpenVrdV0oaHR0cHM6Ly9zaGl6dWt1LnJpa2thLmFwcC8pIHZpYSBXaXJlbGVzcyBkZWJ1Z2dpbmcgd29ya3MgdG9vLgoyLiBPcGVuIEhvdHNwb3Q1R0haIGFuZCBncmFudCB0aGUgU2hpenVrdSBwZXJtaXNzaW9uLgozLiBUYXAgKipGb3JjZSA1IEdIeioqLiBUaGUgaG90c3BvdCByZXN0YXJ0cyBvbiB0aGUgNSBHSHogYmFuZC4KNC4gVXNlICoqQmFjayB0byAyLjQgR0h6KiogdG8gcmVzdG9yZSB0aGUgZGVmYXVsdCBiYW5kLgoKIyMgSG93IGl0IHdvcmtzCgotIFJ1bnMgd2l0aCBzaGVsbCBpZGVudGl0eSB0aHJvdWdoIFNoaXp1a3UgKG5vIHJvb3QpLgotIFNldHMgYHdpZmlfYXBfY2hpcF9zdXBwb3J0NWc9dHJ1ZWAsIHN0b3BzIHRldGhlcmluZywgYXBwbGllcyBhCiAgYFNvZnRBcENvbmZpZ3VyYXRpb25gIHdpdGggYmFuZCA1IEdIeiBhbmQgZXhwbGljaXQgYWxsb3dlZCBBQ1MgY2hhbm5lbHMsCiAgdmFsaWRhdGVzIGl0LCB0aGVuIHN0YXJ0cyB0ZXRoZXJpbmcgYWdhaW4uCi0gVHJpZXMgY2hhbm5lbHMgMzYg4oaSIDQwIOKGkiA0NCDihpIgNDgsIHRoZW4gYXV0by1jaGFubmVsIGFuZCBicmlkZ2VkIHZhcmlhbnRzLAogIHN0b3BwaW5nIGF0IHRoZSBmaXJzdCBvbmUgdGhhdCBjb21lcyB1cC4KCiMjIENyZWRpdHMKCkluc3BpcmVkIGJ5IGFuZCBidWlsdCB3aXRoIHRoZSBoZWxwIG9mCltEZWx0YV0oaHR0cHM6Ly9naXRodWIuY29tL3N1cGVyc2hhZG9lL2RlbHRhKSDigJQgIkFkdmFuY2VkIGhvdHNwb3Qgc2V0dGluZ3MKZm9yIFBpeGVsLWxpa2UgZGV2aWNlcyIgYnkgc3VwZXJzaGFkb2UuIERlbHRhJ3MgYXBwcm9hY2ggb2YgZHJpdmluZyB0aGUKaGlkZGVuIGBJV2lmaU1hbmFnZXJgIC8gYElUZXRoZXJpbmdDb25uZWN0b3JgIEFQSXMgdGhyb3VnaCBTaGl6dWt1IGlzIHdoYXQKbWFkZSB0aGlzIHBvc3NpYmxlOyB0aGlzIGFwcCBhZGFwdHMgdGhhdCBpZGVhIGZvciBTYW1zdW5nIE9uZSBVSSA5LCB3aGVyZQp0aGUgYnJpZGdlZCBkdWFsLWJhbmQgY29uZmlndXJhdGlvbiBubyBsb25nZXIgd29ya3MuCgojIyBBIG5vdGUgb24gaG93IHRoaXMgd2FzIG1hZGUKClRoaXMgYXBwIHdhcyAqKmNvbXBsZXRlbHkgdmliZSBjb2RlZCoqIOKAlCB3cml0dGVuIHRocm91Z2ggY29udmVyc2F0aW9uYWwKQUktYXNzaXN0ZWQgZGV2ZWxvcG1lbnQsIGl0ZXJhdGVkIGxpdmUgYWdhaW5zdCBhIHJlYWwgZGV2aWNlLCBjcmFzaCBsb2cgYnkKY3Jhc2ggbG9nLCB1bnRpbCB0aGUgNSBHSHogaG90c3BvdCBjYW1lIHVwLiBFeHBlY3QgcHJhZ21hdGljIGNvZGUsIG5vdAp0ZXh0Ym9vayBhcmNoaXRlY3R1cmUuIENvbnRyaWJ1dGlvbnMgYW5kIGZpeGVzIGFyZSB3ZWxjb21lLgoKIyMgTGljZW5zZQoKTUlUIOKAlCBzZWUgW0xJQ0VOU0VdKExJQ0VOU0UpLgoKPHAgYWxpZ249ImNlbnRlciI+PGltZyBzcmM9Imljb24ucG5nIiB3aWR0aD0iMTYwIiBhbHQ9IkhvdHNwb3Q1R0haIGljb24iPjwvcD4K
+# Hotspot5GHZ
+
+[آموزش فارسی](README-fa.md) | English
+
+Force the 5 GHz band on your Samsung mobile hotspot — no root required.
+
+On some Samsung phones (tested on a Galaxy A56, SM-A566B, One UI 9), the
+5 GHz hotspot option is greyed out or the hotspot silently falls back to
+2.4 GHz, even though the hardware fully supports 5 GHz. Hotspot5GHZ uses
+[Shizuku](https://shizuku.rikka.app/) to apply a pure 5 GHz SoftAP
+configuration (non-DFS channels 36–48 are tried automatically) and restart
+tethering, keeping your hotspot name and password unchanged.
+
+## How to use
+
+1. Install and start [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+   (recommended — it can start on boot and even without Wi-Fi; uninstall the
+   official Shizuku first, as the signing key differs). The official
+   [Shizuku](https://shizuku.rikka.app/) via Wireless debugging works too.
+2. Open Hotspot5GHZ and grant the Shizuku permission.
+3. Tap **Force 5 GHz**. The hotspot restarts on the 5 GHz band.
+4. Use **Back to 2.4 GHz** to restore the default band.
+
+## How it works
+
+- Runs with shell identity through Shizuku (no root).
+- Sets `wifi_ap_chip_support5g=true`, stops tethering, applies a
+  `SoftApConfiguration` with band 5 GHz and explicit allowed ACS channels,
+  validates it, then starts tethering again.
+- Tries channels 36 → 40 → 44 → 48, then auto-channel and bridged variants,
+  stopping at the first one that comes up.
+
+## Credits
+
+Inspired by and built with the help of
+[Delta](https://github.com/supershadoe/delta) — "Advanced hotspot settings
+for Pixel-like devices" by supershadoe. Delta's approach of driving the
+hidden `IWifiManager` / `ITetheringConnector` APIs through Shizuku is what
+made this possible; this app adapts that idea for Samsung One UI 9, where
+the bridged dual-band configuration no longer works.
+
+## A note on how this was made
+
+This app was **completely vibe coded** — written through conversational
+AI-assisted development, iterated live against a real device, crash log by
+crash log, until the 5 GHz hotspot came up. Expect pragmatic code, not
+textbook architecture. Contributions and fixes are welcome.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+<p align="center"><img src="icon.png" width="160" alt="Hotspot5GHZ icon"></p>
