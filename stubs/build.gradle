@@ -1,0 +1,11 @@
+plugins { id "com.android.library" }
+
+android {
+    namespace "com.aydin.hotspot5gfix.stubs"
+    compileSdk 34
+    defaultConfig { minSdk 30 }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
