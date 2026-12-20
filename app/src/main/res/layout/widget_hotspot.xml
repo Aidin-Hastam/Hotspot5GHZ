@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="12dp"
+    android:background="@drawable/widget_bg">
+
+    <TextView
+        android:id="@+id/widget_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hotspot: unknown"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#ECEFF4" />
+
+    <Button
+        android:id="@+id/widget_force"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="⚡ Force 5 GHz"
+        android:textAllCaps="false"
+        android:textColor="#06280F"
+        android:background="@drawable/widget_button_bg" />
+</LinearLayout>

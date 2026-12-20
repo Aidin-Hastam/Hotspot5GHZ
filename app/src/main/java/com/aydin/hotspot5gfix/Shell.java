@@ -250,6 +250,11 @@ final class Shell {
      */
     SoftApConfiguration buildVariant(SoftApConfiguration base, int band, int[] bands, int channel)
             throws Exception {
+        return buildVariant(base, band, bands, channel, false);
+    }
+
+    SoftApConfiguration buildVariant(SoftApConfiguration base, int band, int[] bands,
+                                     int channel, boolean gaming) throws Exception {
         SoftApConfiguration.Builder b = new SoftApConfiguration.Builder(base);
         b.setBand(band);
         if (Build.VERSION.SDK_INT >= 31 && bands != null) {
@@ -268,6 +273,45 @@ final class Shell {
         if (channel > 0) {
             call(b, "setChannel", new Class<?>[]{int.class, int.class}, channel, BAND_5);
         }
+        if (gaming) applyGamingTweaks(b);
         return b.build();
+    }
+
+    /**
+     * Gaming / Max Speed tweaks, all best-effort via reflection (hidden
+     * Builder APIs vary by Android version / OEM): 80 MHz channel width
+     * and no auto-shutdown while a client is connected.
+     */
+    private void applyGamingTweaks(SoftApConfiguration.Builder b) {
+        // 80 MHz width: method name/value differ across releases.
+        // ScanResult.CHANNEL_WIDTH_80MHZ = 3; some OEMs take MHz (80).
+        String[][] widthAttempts = {
+                {"setChannelWidth", "3"}, {"setChannelWidth", "80"},
+                {"setMaxChannelBandwidth", "80"}, {"setMaxChannelBandwidth", "3"},
+                {"setBandwidth", "80"}, {"setChannelBandwidth", "80"},
+        };
+        boolean widthOk = false;
+        for (String[] a : widthAttempts) {
+            try {
+                call(b, a[0], new Class<?>[]{int.class}, Integer.parseInt(a[1]));
+                log.log("gaming: " + a[0] + "(" + a[1] + ") ok (80 MHz requested)");
+                widthOk = true;
+                break;
+            } catch (Throwable ignored) { }
+        }
+        if (!widthOk) log.log("gaming: no channel-width API accepted; keeping default width");
+
+        boolean shutdownOk = false;
+        try {
+            call(b, "setAutoShutdownEnabled", new Class<?>[]{boolean.class}, false);
+            log.log("gaming: setAutoShutdownEnabled(false) ok");
+            shutdownOk = true;
+        } catch (Throwable ignored) { }
+        try {
+            call(b, "setShutdownTimeoutMillis", new Class<?>[]{long.class}, 0L);
+            log.log("gaming: setShutdownTimeoutMillis(0) ok");
+            shutdownOk = true;
+        } catch (Throwable ignored) { }
+        if (!shutdownOk) log.log("gaming: auto-shutdown API unavailable; keeping default");
     }
 }

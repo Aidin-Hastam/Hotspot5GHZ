@@ -1,4 +1,7 @@
+// Top-level build file. The app module lives in app/ (see settings.gradle).
+// Note: the supported build route is the manual pipeline in build.sh;
+// these Gradle files are kept for Android Studio users.
 plugins {
-    id "com.android.application" version "8.7.3" apply false
-    id "com.android.library" version "8.7.3" apply false
+    id "com.android.application" version "8.5.2" apply false
+    id "com.android.library" version "8.5.2" apply false
 }

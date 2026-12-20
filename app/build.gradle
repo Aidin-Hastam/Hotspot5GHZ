@@ -7,8 +7,8 @@ android {
         applicationId "com.aydin.hotspot5gfix"
         minSdk 30
         targetSdk 34
-        versionCode 6
-        versionName "1.5"
+        versionCode 35
+        versionName "1.1"
     }
     buildTypes {
         release { minifyEnabled false }

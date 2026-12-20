@@ -11,6 +11,8 @@ public class WifiManager {
     public void registerSoftApCallback(Executor executor, SoftApCallback callback) {
         throw new RuntimeException("stub!");
     }
+    public boolean startScan() { throw new RuntimeException("stub!"); }
+    public List<ScanResult> getScanResults() { throw new RuntimeException("stub!"); }
 
     /**
      * On Android 16 / One UI 9 this is an INTERFACE (v1.4 log:

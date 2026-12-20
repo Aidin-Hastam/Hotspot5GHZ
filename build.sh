@@ -9,7 +9,8 @@ AJAR="$ANDROID_HOME/platforms/android-34/android.jar"
 OUT=build/manual
 rm -rf "$OUT"; mkdir -p "$OUT/deps" "$OUT/stub-classes" "$OUT/classes" "$OUT/dex"
 
-for aar in ../deps/*.aar; do
+DEPS_DIR=../deps; [ -d "$DEPS_DIR" ] || DEPS_DIR=./deps
+for aar in "$DEPS_DIR"/*.aar; do
   name=$(basename "$aar" .aar)
   unzip -oq "$aar" classes.jar -d "$OUT/deps/$name"
 done
@@ -26,8 +27,8 @@ DEPS=$(ls "$OUT"/deps/*/classes.jar | paste -sd:)
   $(find "$OUT/classes" -name '*.class') $(ls "$OUT"/deps/*/classes.jar)
 
 "$BT/aapt2" compile --dir app/src/main/res -o "$OUT/res.zip"
-"$BT/aapt2" link -I "$AJAR" --manifest app/src/main/AndroidManifest.xml -R "$OUT/res.zip" \
-  --min-sdk-version 30 --target-sdk-version 34 --version-code 14 --version-name 1.0 \
+"$BT/aapt2" link --auto-add-overlay -I "$AJAR" --manifest app/src/main/AndroidManifest.xml -R "$OUT/res.zip" \
+  --min-sdk-version 30 --target-sdk-version 34 --version-code 35 --version-name 1.1 \
   -o "$OUT/unsigned.apk"
 (cd "$OUT/dex" && zip -q ../unsigned.apk classes.dex)
 

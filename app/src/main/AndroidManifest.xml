@@ -7,6 +7,7 @@
     <uses-permission
         android:name="android.permission.NEARBY_WIFI_DEVICES"
         android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- From rikka.shizuku:provider AAR manifest (manual build has no manifest merger) -->
     <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
 
@@ -35,6 +36,47 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Quick Settings (control center) tile, v1.2 -->
+        <service
+            android:name=".HotspotTileService"
+            android:label="@string/tile_label"
+            android:icon="@mipmap/ic_launcher"
+            android:exported="true"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="true" />
+        </service>
+
+        <!-- Home-screen widget, v1.2 -->
+        <receiver
+            android:name=".HotspotWidget"
+            android:label="Hotspot5GHZ"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.aydin.hotspot5gfix.action.WIDGET_FORCE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info" />
+        </receiver>
+
+        <!-- Notification actions, v1.2 -->
+        <receiver
+            android:name=".ActionReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.aydin.hotspot5gfix.action.FORCE" />
+                <action android:name="com.aydin.hotspot5gfix.action.BACK" />
+                <action android:name="com.aydin.hotspot5gfix.action.OFF" />
+            </intent-filter>
+        </receiver>
+
 
         <provider
             android:name="rikka.shizuku.ShizukuProvider"

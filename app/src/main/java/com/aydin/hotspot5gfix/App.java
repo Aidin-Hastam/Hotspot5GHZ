@@ -27,7 +27,7 @@ public class App extends Application {
             try { if (cur.exists()) cur.renameTo(prev); } catch (Throwable ignored) { }
         } catch (Throwable ignored) { }
         installCrashHandler();
-        // v1.3: ShizukuProvider.onCreate otherwise calls Sui.isSui()/Sui.init()
+        // v1.1: ShizukuProvider.onCreate otherwise calls Sui.isSui()/Sui.init()
         // before any UI exists — prime suspect for the instant crash. Disable
         // that auto-initialization here, before providers are created.
         try {
